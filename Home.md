@@ -6,3 +6,5 @@
 * Separate major versions in tables
 * Re-add missing `*` and `major.*` tables
 * Include all hackage package in listing
+* Link failed dep to its page
+* Queueing builds
