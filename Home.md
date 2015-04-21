@@ -9,3 +9,4 @@
 * Link failed dep to its page
 * Queueing builds
 * Password protection for build queueing
+* Fetch old build reports
