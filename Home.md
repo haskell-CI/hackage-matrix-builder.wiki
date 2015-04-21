@@ -8,3 +8,4 @@
 * Include all hackage package in listing
 * Link failed dep to its page
 * Queueing builds
+* Password protection for build queueing
