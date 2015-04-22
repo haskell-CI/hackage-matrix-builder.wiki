@@ -15,3 +15,4 @@
 ### Herbert
 
 * provide JSON index of all packages known of Hackage (currently ~8000) with a bit of meta-info
+* save old build reports
