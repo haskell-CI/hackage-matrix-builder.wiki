@@ -4,9 +4,9 @@
 
 * Re-add missing `*` and `major.*` tables
 * Include all hackage package in listing (blocked)
-* Link failed dep to its page
 * Fetch old build reports (blocked)
 * Secure password
+* ~~Link failed dep to its page~~
 * ~~Cool auto complete dropdown~~
 * ~~Separate major versions in tables~~
 * ~~Queueing builds~~
