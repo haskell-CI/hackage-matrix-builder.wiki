@@ -3,7 +3,7 @@
 ### Adam
 
 * Re-add missing `*` and `major.*` tables
-* Include all hackage package in listing (blocked)
+* Include all hackage packages in listing (blocked)
 * Fetch old build reports (blocked)
 * ~~Secure password~~
 * ~~Link failed dep to its page~~
