@@ -3,8 +3,10 @@
 ### Adam
 
 * Re-add missing `*` and `major.*` tables
-* Include all hackage packages in listing (blocked)
+* Include all hackage packages in listing
 * Fetch old build reports (blocked)
+* use pushState and handle popstate
+* Allow highlighting a build `/package/zlib#ghc-7.10/0.6.1.0`
 * ~~Secure password~~
 * ~~Link failed dep to its page~~
 * ~~Cool auto complete dropdown~~
