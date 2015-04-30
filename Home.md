@@ -4,7 +4,7 @@
 
 * Re-add missing `*` and `major.*` tables
 * Fetch old build reports (blocked)
-* Tristate queue priorities (`high`/`normal`/`low`)
+* ~~Tristate queue priorities (`high`/`normal`/`low`)~~
 * ~~Allow highlighting a build `/package/zlib#ghc-7.10/0.6.1.0`~~
 * ~~use pushState and handle popstate~~
 * ~~Build report listing page~~
