@@ -4,7 +4,7 @@
 
 * Re-add missing `*` and `major.*` tables
 * Fetch old build reports (blocked)
-* Allow highlighting a build `/package/zlib#ghc-7.10/0.6.1.0`
+* ~~Allow highlighting a build `/package/zlib#ghc-7.10/0.6.1.0`~~
 * ~~use pushState and handle popstate~~
 * ~~Build report listing page~~
 * ~~Package listing page~~
